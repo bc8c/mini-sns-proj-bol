@@ -1,0 +1,51 @@
+.post {
+  background-color: #e8f4fd;
+  border: 2px solid #3498db;
+  border-radius: 5px;
+  padding: 20px;
+  width: 400px;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+hr {
+  width: 400px;
+  margin: 20px auto;
+  border: 0;
+  border-top: 1px solid #ccc;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.add-comment {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+.comments {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.comments p {
+  background-color: #dce5ee9f;
+  padding: 5px 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+.comments button {
+  font-size: 12px;
+  padding: 5px;
+}

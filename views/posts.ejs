@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Posts - Mini SNS</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/posts.css" />
+  </head>
+  <body>
+    <%- include("header") %>
+
+    <h1>📋 Recent Posts</h1>
+
+    <!-- Container for all posts -->
+    <div class="post-list">
+      <% posts.forEach(function(post) { %> <%- include("feed", { post: post })%>
+      <% }); %>
+    </div>
+
+    <br />
+
+    <!-- Link back to home -->
+    <%- include("footer") %>
+  </body>
+
+  <!-- 외부 JS 파일 연결 -->
+  <script src="js/posts.js"></script>
+</html>
